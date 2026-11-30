@@ -140,16 +140,49 @@
     }
 
     .nota {
-      font-size: .9rem;
-      color: #53665a;
-    }
+  font-size: .9rem;
+  color: #53665a;
+}
 
-    footer {
-      background: var(--oscuro);
-      color: white;
-      text-align: center;
-      padding: 30px 8%;
-    }
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin: 30px 0;
+}
+
+.galeria h3 {
+  grid-column: 1 / -1;
+  color: var(--verde);
+}
+
+.galeria figure {
+  margin: 0;
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 16px #173b2b12;
+}
+
+.galeria img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+
+.galeria figcaption {
+  text-align: center;
+  padding-top: 10px;
+  color: var(--texto);
+}
+
+footer {
+  background: var(--oscuro);
+  color: white;
+  text-align: center;
+  padding: 30px 8%;
+}
 
     footer a { color: #b7edb8; }
 
@@ -262,6 +295,19 @@
 
   <section id="experiencia">
     <h2>La experiencia interactiva</h2>
+    <div class="galeria">
+    <h3>Galería del videojuego</h3>
+
+    <figure>
+        <img src="imagenes/Menu.png" alt="Menú principal de Mariquita Verde">
+        <figcaption>Menú principal del videojuego.</figcaption>
+    </figure>
+
+    <figure>
+        <img src="imagenes/mariquita.png" alt="Mariquita en el escenario del videojuego">
+        <figcaption>La mariquita en su entorno natural.</figcaption>
+    </figure>
+</div>
     <p>
       El jugador controla una mariquita dentro de un escenario natural.
       A medida que explora el entorno, encuentra diferentes elementos
