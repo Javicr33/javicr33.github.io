@@ -1,0 +1,409 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mariquita Verde, videojuego educativo sobre el cuidado del medio ambiente y la protección de los ecosistemas.">
+  <title>Mariquita Verde | Videojuego educativo</title>
+  <style>
+    :root {
+      --verde: #237a45;
+      --verde-claro: #dff4df;
+      --oscuro: #173b2b;
+      --fondo: #f5faf4;
+      --texto: #26372d;
+      --blanco: #ffffff;
+    }
+
+    * { box-sizing: border-box; scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--fondo);
+      color: var(--texto);
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--oscuro);
+      color: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    header strong { font-size: 1.3rem; }
+
+    nav { display: flex; flex-wrap: wrap; gap: 17px; }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: .92rem;
+    }
+
+    nav a:hover { color: #b7edb8; }
+
+    .hero {
+      padding: 90px 8%;
+      text-align: center;
+      color: white;
+      background: linear-gradient(135deg, #174d32, #319653);
+    }
+
+    .hero .insecto { font-size: 75px; }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      margin: 10px 0;
+    }
+
+    .hero p {
+      max-width: 720px;
+      margin: 15px auto 30px;
+      font-size: 1.15rem;
+    }
+
+    .boton {
+      display: inline-block;
+      background: #f4d35e;
+      color: #243b2b;
+      padding: 13px 26px;
+      border-radius: 30px;
+      font-weight: bold;
+      text-decoration: none;
+      margin: 7px;
+    }
+
+    .boton:hover { transform: translateY(-2px); }
+
+    .boton-secundario {
+      background: transparent;
+      color: white;
+      border: 2px solid white;
+    }
+
+    section {
+      padding: 65px 8%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    section h2 {
+      color: var(--verde);
+      font-size: 2rem;
+      margin-top: 0;
+    }
+
+    .centrado { text-align: center; }
+
+    .rejilla {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 22px;
+      margin-top: 25px;
+    }
+
+    .tarjeta {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 16px #173b2b12;
+      border: 1px solid #e1eee1;
+    }
+
+    .tarjeta h3 { color: var(--verde); }
+
+    .icono { font-size: 38px; }
+
+    .destacado {
+      background: var(--verde-claro);
+      border-radius: 18px;
+      padding: 30px;
+    }
+
+    .juego {
+      background: #e8f5e9;
+      text-align: center;
+      border-radius: 20px;
+      padding: 40px 20px;
+    }
+
+    .juego .boton {
+      background: var(--verde);
+      color: white;
+    }
+
+    .nota {
+      font-size: .9rem;
+      color: #53665a;
+    }
+
+    footer {
+      background: var(--oscuro);
+      color: white;
+      text-align: center;
+      padding: 30px 8%;
+    }
+
+    footer a { color: #b7edb8; }
+
+    @media (max-width: 650px) {
+      header { justify-content: center; text-align: center; }
+      nav { justify-content: center; }
+      .hero { padding: 65px 6%; }
+      section { padding: 45px 6%; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <strong>🐞 MARIQUITA VERDE</strong>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#proyecto">Proyecto</a>
+    <a href="#objetivos">Objetivos</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#tecnico">Técnico</a>
+    <a href="#creditos">Créditos</a>
+  </nav>
+</header>
+
+<main>
+
+  <div class="hero" id="inicio">
+    <div class="insecto">🐞🌱</div>
+    <h1>MARIQUITA VERDE</h1>
+    <p>
+      Una aventura interactiva que invita a cuidar la naturaleza,
+      proteger los ecosistemas y reflexionar sobre nuestras acciones
+      frente al medio ambiente.
+    </p>
+    <a class="boton" href="https://javier-cifuentes-rivera.itch.io/mariquita-verde" target="_blank" rel="noopener">
+      JUGAR AHORA
+    </a>
+    <a class="boton boton-secundario" href="#proyecto">Conocer el proyecto</a>
+  </div>
+
+  <section id="proyecto">
+    <h2>Sobre el proyecto</h2>
+    <p>
+      Mariquita Verde es un videojuego educativo desarrollado en Unity.
+      El jugador controla una mariquita que recorre un entorno natural
+      mientras realiza actividades relacionadas con el cuidado ambiental.
+    </p>
+    <p>
+      Durante la experiencia debe recolectar monedas, recoger residuos,
+      recuperar gotas de agua y evitar zonas contaminadas. También debe
+      administrar su energía y aprovechar las zonas de recuperación.
+    </p>
+
+    <div class="destacado">
+      <strong>Propósito:</strong>
+      promover la conciencia ambiental mediante una experiencia
+      interactiva que relaciona el juego con el aprendizaje y la
+      responsabilidad frente al entorno natural.
+    </div>
+  </section>
+
+  <section id="problematica">
+    <h2>Problemática abordada</h2>
+    <p>
+      La contaminación, la disposición inadecuada de residuos y el
+      desperdicio del agua representan desafíos para la conservación
+      de los ecosistemas. Mariquita Verde aborda estas situaciones
+      desde una experiencia lúdica que invita a reconocer la importancia
+      de proteger los recursos naturales y mantener limpios los espacios
+      que habitamos.
+    </p>
+  </section>
+
+  <section id="objetivos">
+    <h2>Objetivos del proyecto</h2>
+    <div class="rejilla">
+      <article class="tarjeta">
+        <div class="icono">🎯</div>
+        <h3>Objetivo general</h3>
+        <p>
+          Desarrollar un videojuego educativo interactivo que fomente
+          la conciencia ambiental mediante actividades de protección
+          de la naturaleza y cuidado de los recursos.
+        </p>
+      </article>
+      <article class="tarjeta">
+        <div class="icono">🌳</div>
+        <h3>Objetivos específicos</h3>
+        <ul>
+          <li>Representar un entorno natural interactivo.</li>
+          <li>Incorporar retos de recolección de residuos.</li>
+          <li>Promover el cuidado y uso responsable del agua.</li>
+          <li>Integrar mecánicas de energía, recuperación y progreso.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="publico">
+    <h2>Público objetivo</h2>
+    <p>
+      El videojuego está dirigido principalmente a niños, jóvenes y
+      personas interesadas en experiencias educativas relacionadas
+      con el medio ambiente. Su propuesta permite acercarse al cuidado
+      de la naturaleza a través de retos sencillos e interacción.
+    </p>
+  </section>
+
+  <section id="experiencia">
+    <h2>La experiencia interactiva</h2>
+    <p>
+      El jugador controla una mariquita dentro de un escenario natural.
+      A medida que explora el entorno, encuentra diferentes elementos
+      y desafíos que debe superar.
+    </p>
+
+    <div class="rejilla">
+      <article class="tarjeta">
+        <div class="icono">🪙</div>
+        <h3>Recolección de monedas</h3>
+        <p>Permite registrar el avance mediante la recolección de diez monedas.</p>
+      </article>
+      <article class="tarjeta">
+        <div class="icono">♻️</div>
+        <h3>Gestión de residuos</h3>
+        <p>El jugador recoge seis residuos distribuidos por el escenario.</p>
+      </article>
+      <article class="tarjeta">
+        <div class="icono">💧</div>
+        <h3>Cuidado del agua</h3>
+        <p>La experiencia incorpora seis gotas de agua para recolectar.</p>
+      </article>
+      <article class="tarjeta">
+        <div class="icono">⚡</div>
+        <h3>Sistema de energía</h3>
+        <p>Las zonas contaminadas reducen la energía y las zonas de recuperación permiten restaurarla.</p>
+      </article>
+      <article class="tarjeta">
+        <div class="icono">🌿</div>
+        <h3>Entorno natural</h3>
+        <p>Un escenario con árboles, flores, caminos y elementos ambientales.</p>
+      </article>
+      <article class="tarjeta">
+        <div class="icono">🔄</div>
+        <h3>Reinicio de partida</h3>
+        <p>Permite comenzar nuevamente cuando termina la partida.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="produccion">
+    <h2>Libro de producción y piezas gráficas</h2>
+    <p>
+      El proceso de producción comprende la conceptualización de la
+      propuesta, la construcción del escenario, el diseño del personaje,
+      la implementación de las mecánicas y la validación del prototipo.
+    </p>
+    <div class="destacado">
+      <p>
+        En este espacio se integrarán las evidencias visuales del proceso:
+        bocetos, diseño del personaje, capturas del escenario, interfaz,
+        elementos interactivos y pantallas del videojuego.
+      </p>
+      <p class="nota">
+        Pendiente: incorporar las imágenes y el libro de producción
+        elaborados durante las fases anteriores.
+      </p>
+    </div>
+  </section>
+
+  <section id="tecnico">
+    <h2>Desarrollo y arquitectura técnica</h2>
+    <div class="rejilla">
+      <article class="tarjeta">
+        <h3>Motor de desarrollo</h3>
+        <p>Unity 6, con publicación del prototipo mediante tecnología WebGL.</p>
+      </article>
+      <article class="tarjeta">
+        <h3>Programación</h3>
+        <p>C# y programación orientada a objetos para implementar el movimiento, las interacciones y los sistemas del juego.</p>
+      </article>
+      <article class="tarjeta">
+        <h3>Interacción</h3>
+        <p>Movimiento del personaje, detección de objetos, recolección, contadores, energía y reinicio de partida.</p>
+      </article>
+      <article class="tarjeta">
+        <h3>Publicación</h3>
+        <p>Compilación WebGL alojada en itch.io para permitir el acceso desde un navegador web.</p>
+      </article>
+    </div>
+
+    <h3>Componentes principales del sistema</h3>
+    <ul>
+      <li><strong>MovimientoMariquita:</strong> controla el desplazamiento del personaje.</li>
+      <li><strong>RecolectorMonedas:</strong> gestiona la recolección y el contador de monedas.</li>
+      <li><strong>RecolectorResiduos:</strong> registra los residuos recogidos.</li>
+      <li><strong>RecolectorAgua:</strong> gestiona la recolección de gotas de agua.</li>
+      <li><strong>EnergiaJugador:</strong> administra la energía y las condiciones de derrota.</li>
+      <li><strong>ReiniciarPartida:</strong> permite reiniciar la escena.</li>
+      <li><strong>MenuPrincipal:</strong> gestiona la navegación desde el menú inicial.</li>
+    </ul>
+  </section>
+
+  <section id="validacion">
+    <h2>Validación y mejoras</h2>
+    <p>
+      Durante el desarrollo se realizaron pruebas de movimiento,
+      detección y recolección de objetos, actualización de contadores,
+      funcionamiento de la energía, zonas contaminadas, recuperación
+      y reinicio de partida.
+    </p>
+    <p>
+      También se corrigieron problemas de interacción y configuración
+      de escenas, y se verificó la compilación WebGL mediante pruebas
+      locales y su publicación en itch.io.
+    </p>
+  </section>
+
+  <section id="jugar">
+    <div class="juego">
+      <div class="icono">🎮🐞</div>
+      <h2>¡Explora y protege la naturaleza!</h2>
+      <p>Accede al videojuego y vive la experiencia de Mariquita Verde.</p>
+      <a class="boton" href="https://javier-cifuentes-rivera.itch.io/mariquita-verde" target="_blank" rel="noopener">
+        JUGAR MARIQUITA VERDE
+      </a>
+    </div>
+  </section>
+
+  <section id="creditos">
+    <h2>Créditos y referencias</h2>
+    <p><strong>Proyecto:</strong> Mariquita Verde.</p>
+    <p><strong>Autor:</strong> Javier Cifuentes Rivera.</p>
+    <p><strong>Herramientas:</strong> Unity 6, C# y GitHub Pages.</p>
+    <p><strong>Publicación del videojuego:</strong>
+      <a href="https://javier-cifuentes-rivera.itch.io/mariquita-verde" target="_blank" rel="noopener">itch.io</a>.
+    </p>
+    <p class="nota">
+      Las fuentes bibliográficas, recursos gráficos externos y
+      atribuciones deberán completarse con los materiales efectivamente
+      utilizados durante el desarrollo, aplicando las normas APA vigentes.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p><strong>MARIQUITA VERDE</strong> 🐞🌱</p>
+  <p>Una experiencia interactiva para aprender a cuidar nuestro entorno.</p>
+  <p>Proyecto académico de Ingeniería Multimedia.</p>
+  <p>© 2026</p>
+</footer>
+
+</body>
+</html>
